@@ -1,70 +1,39 @@
-# 👋 Hey, I'm Talha Mirza  
+# 👋 Hey, I’m Talha Mirza
 
-Welcome to my corner of GitHub! 🚀  
-I'm a **CS undergrad** passionate about **Cybersecurity, Pentesting, and AI**.  
-I love building tools, experimenting with code, and sharing what I learn along the way.  
+I build AI workflows that take repetitive work off someone’s plate. I’m a CS student at FAST-NUCES in Karachi, and I share my automation work through [Autom8n](https://www.autom8n.dev/projects).
 
+**Open to AI and automation internships, especially remote roles.**
 
----
-
-
-## 📊 GitHub Stats  
-
-<div align="center">
-
-![Talha's GitHub stats](https://github-readme-stats.vercel.app/api?username=thetalhamirza&show_icons=true&theme=radical) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thetalhamirza&layout=compact&theme=radical)
-
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=thetalhamirza&theme=radical)
-
-</div>
-
+[Portfolio](https://www.autom8n.dev/projects) · [LinkedIn](https://www.linkedin.com/in/thetalhamirza/)
 
 ---
 
-## 🔥 About Me  
-- 💻 Currently diving deep into **Python, C++, and Cybersecurity projects**  
-- 🕵️ Training to be a **Pentester**  
-- 🌱 Exploring **AI + Automation** for productivity & problem-solving  
-- ⚡ Fun fact: I prefer breaking things first and fixing them later 😉  
+## 🚀 Featured Projects
+
+| Project | What I built |
+| --- | --- |
+| [Google Classroom Downloader](https://github.com/thetalhamirza/google-classroom-downloader) | A Python CLI I built because I got tired of downloading course files one by one before exams. It organizes materials locally, skips unchanged files, and retries failed downloads. |
+| [Voice AI Dispatcher](https://www.autom8n.dev/projects/voice-ai-agent-case-study) | A paid trial built with Vapi and Supabase. It qualifies callers, books inspection slots, and uses PostgreSQL to enforce a booking limit per time slot. |
+| [AI Video Content Pipeline](https://www.autom8n.dev/projects/content-pipeline-case-study) | A client workflow that generates three unique videos a day, adds captions, and publishes them to Instagram and TikTok. |
+
+I’ve also shipped a WooCommerce support chatbot that searches product and policy information and checks live prices and stock through the store’s API.
 
 ---
 
-## 🛠️ Tech Stack  
+## ⚡ A Bit About Me
 
-**Languages & Frameworks:**  
-`Python` · `C++` · `C` · `Bash` · `HTML` · `CSS` · `JavaScript`  
+- **What I like building:** customer support tools, API integrations, and workflows that can run without someone babysitting them.
+- **My favorite part:** figuring out what should happen when the API is down, the data is messy, or the AI is unsure.
+- **Outside automation:** I still enjoy networking and security labs. Also, basketball 🏀
 
-**Cybersecurity & Networking:**  
-`Scapy` · `Wireshark` · `Nmap` · `Burp Suite` · `Metasploit`  
+## 🛠️ What I Work With
 
-**Dev Tools & Platforms:**  
-`Linux` · `Git` · `GitHub` · `Postman` · `Docker` · `VS Code` · `Vim`  
+- **Automation:** n8n, REST APIs, webhooks
+- **AI:** LLM APIs, retrieval-augmented generation (RAG), Pinecone, Vapi
+- **Code & data:** Python, JavaScript, SQL, PostgreSQL, Supabase
+- **Deployment:** Docker, Linux, Git
 
-**Databases & APIs:**  
-`MySQL` · `SQLite` · `REST APIs`  
+## 📬 Connect With Me
 
-*(and yes, basketball 🏀)*
+If you’re building AI tools that solve real problems, I’d love to hear what you’re working on. Say hi on [LinkedIn](https://www.linkedin.com/in/thetalhamirza/).
 
----
-
-## 🚀 Featured Projects  
-⚙️ Port Scanner - Finds open ports and services on a given IP address (MultiThreaded)  
-📧 AI Gmail Add-on – Kinda like a Jarvis for Gmail (still working on it)  
-🧹 Ping Sweeper - Find all responsive nodes on a network *(Again multithreaded bcz i love it)*
-
-
----
-
-## 📬 Connect with Me  
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/thetalhamirza)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://pk.linkedin.com/in/thetalhamirza)  
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/talhamizzza/)  
-
-</div>  
-
----
-
-⭐️ *If you like what I do, consider following me here on GitHub!*  
